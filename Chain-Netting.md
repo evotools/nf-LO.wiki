@@ -28,6 +28,8 @@ Another important factor is the generation of the chain file through axtChain. T
 It is possible to switch off netSyntenic by using the `--no_netsynt` flag.
 It is also possible to specify custom axtChain parameters using the flag `--chainCustom`:
 ```
-nextflow run evotools/nf-LO --igenome_source GRCh37 --igenome_target GRCh38 --chainCustom '-minScore=5000 -linearGap=medium'
+nextflow run evotools/nf-LO --igenome_source GRCh37 \
+   --igenome_target GRCh38 \
+   --chainCustom '-minScore=5000 -linearGap=medium'
 ```  
 
