@@ -26,10 +26,13 @@ Another important factor is the generation of the chain file through axtChain. T
 |       same        | -minScore=5000 -linearGap=medium |
 
 It is possible to switch off netSyntenic by using the `--no_netsynt` flag.
-It is also possible to specify custom axtChain parameters using the flag `--chainCustom`:
+It is also possible to specify custom axtChain parameters using the flag `--chainCustom`.
+The example below run the workflow using the GRCh37 and GRCh38 using lastz, with `near` configuration for the alignments, and a custom
+`axtChain` configuration   
 ```
 nextflow run evotools/nf-LO --igenome_source GRCh37 \
    --igenome_target GRCh38 \
+   --no_netsynt \
    --chainCustom '-minScore=5000 -linearGap=medium'
 ```  
 
