@@ -50,7 +50,7 @@ Blat preset for aligning same/near genomes are [here](https://github.com/ENCODE-
 ## Custom parameters
 You can apply your own custom parameters to an alignment simply with the `--custom` flag:
 ```
-nextflow run evotools/nf-LO --igenome_source GRCh37 --igenome_target GRCh38 --aligner minimap2 --custom '-cx asm5 -l 10000' 
+nextflow run evotools/nf-LO --igenome_source GRCh37 --igenome_target GRCh38 --custom '-cx asm5 -l 10000' --aligner minimap2  
 ``` 
 
 
