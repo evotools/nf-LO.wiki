@@ -1,7 +1,7 @@
 # Input file
 The software accepts inputs in the common fasta format, uncompressed or compressed with gzip.
 Input files can be specified as:
-1. Local files
+1. Local files: see input page [here](https://github.com/evotools/nf-LO/wiki/Input-files)
 2. Remote links to a web file (e.g. ftp addresses)
 3. [iGenomes](https://support.illumina.com/sequencing/sequencing_software/igenome.html) accession
 4. [NCBI](https://www.ncbi.nlm.nih.gov/genome/?term=) RefSeq/Genbank accession (GCF or GCA codes)
