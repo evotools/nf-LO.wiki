@@ -15,24 +15,15 @@ If you use aligners like lastz and minimap2, it will use netSyntenic to refine t
 Another important factor is the generation of the chain file through axtChain. The software uses a series of presents, based on the aligner and distance configuration provided:
 
 
-|   Aligner |       Preset      |   axtChain    |
-|-----------|-------------------|---------------|
-| lastz     |       near        | -minScore=5000 -linearGap=medium |
-|           |       medium      | -minScore=3000 -linearGap=medium |
-|           |       far         | -minScore=5000 -linearGap=loose |
-|           |      primate      | -minScore=5000 -linearGap=medium |
-|           |      general      | -minScore=3000 -linearGap=medium |
-| blat      |       near        | -minScore=5000 -linearGap=medium |
-|           |       medium      | -minScore=3000 -linearGap=medium |
-|           |       far         | -minScore=5000 -linearGap=loose |
-|           |       balanced    | -minScore=5000 -linearGap=medium    |
-| minimap2  |       near        | -minScore=5000 -linearGap=medium |
-|           |       medium      | -minScore=3000 -linearGap=medium |
-|           |       far         | -minScore=5000 -linearGap=loose |
-| GSAlign   |       near        | -minScore=5000 -linearGap=medium |
-|           |       medium      | -minScore=3000 -linearGap=medium |
-|           |       far         | -minScore=5000 -linearGap=loose |
-|           |       same        | -minScore=5000 -linearGap=medium |
+|       Preset      |   axtChain    |
+|-------------------|---------------|
+|       near        | -minScore=5000 -linearGap=medium |
+|       medium      | -minScore=3000 -linearGap=medium |
+|       far         | -minScore=5000 -linearGap=loose |
+|      primate      | -minScore=5000 -linearGap=medium |
+|      general      | -minScore=3000 -linearGap=medium |
+|       balanced    | -minScore=5000 -linearGap=medium    |
+|       same        | -minScore=5000 -linearGap=medium |
 
 It is possible to switch off netSyntenic by using the `--no_netsynt` flag.
 It is also possible to specify custom axtChain parameters using the flag `--chainCustom`:
