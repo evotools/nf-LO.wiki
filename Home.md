@@ -10,5 +10,5 @@ The workflow consists of four major steps:
 See the separate subsections for further details:
 1. [Inputs](https://github.com/evotools/nf-LO/wiki/Input-files) 
 2. [Alignments](https://github.com/evotools/nf-LO/wiki/Alignments)
-3. [Chain/Net]()
+3. [Chain/Net](https://github.com/evotools/nf-LO/wiki/Chain-Netting)
 4. [Liftover]()
