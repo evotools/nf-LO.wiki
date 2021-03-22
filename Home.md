@@ -15,4 +15,4 @@ If you want more control over the workflow, and try to improve your newly genera
 3. [Chain/Net](https://github.com/evotools/nf-LO/wiki/Chain-Netting)
 4. [Liftover]()
 
-See configurations for how to generate custom configurations for the workflow.
+See the [custom configurations](https://github.com/evotools/nf-LO/wiki/Custom-configurations) section to run the workflow in your local computation system.
