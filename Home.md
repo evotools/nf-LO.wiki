@@ -7,7 +7,9 @@ The workflow consists of four major steps:
 3. Chain/netting: generation of the chain/net for the liftover
 4. Lift the positions: if a file is specified, it will be automatically lifted (if possible)
 
-See the separate subsections for further details:
+If you have a couple of genomes that you want to process, you can simply follow our step-by-step guide, which will put you up and running with *nf-LO*!
+
+If you want more control over the workflow, and try to improve your newly generated chain/net files, simply follow the sub-sections below:
 1. [Inputs](https://github.com/evotools/nf-LO/wiki/Input-files) 
 2. [Alignments](https://github.com/evotools/nf-LO/wiki/Alignments)
 3. [Chain/Net](https://github.com/evotools/nf-LO/wiki/Chain-Netting)
