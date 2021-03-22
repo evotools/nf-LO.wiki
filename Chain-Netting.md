@@ -4,7 +4,7 @@ The process of chain/netting takes the alignments generated in the previous stag
 2. Generate chain: use axtChain to generate the chain file; the configuration change depending on the distance of the genomes 
 2. Filter out repetitive blocks (ChainAntiRepeat)
 3. Remove chains that can't be netted, and create the net file (chainPreNet/chainNet)
-4. Add synteny info to the net file using netSyntenic (optional, can be turned off by `--no_netsynt`)
+4. Add synteny info to the net file using netSyntenic (optional, can be turned off by `--no_netsynt`; **recommended for medium and distantly related genomes**)
 5. Subset the chain using the net file (chainNetSubset)
 
 ## Pre-sets and custom configuration
@@ -35,4 +35,3 @@ nextflow run evotools/nf-LO --igenome_source GRCh37 \
    --no_netsynt \
    --chainCustom '-minScore=5000 -linearGap=medium'
 ```  
-
