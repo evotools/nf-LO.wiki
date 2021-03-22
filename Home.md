@@ -14,3 +14,5 @@ If you want more control over the workflow, and try to improve your newly genera
 2. [Alignments](https://github.com/evotools/nf-LO/wiki/Alignments)
 3. [Chain/Net](https://github.com/evotools/nf-LO/wiki/Chain-Netting)
 4. [Liftover]()
+
+See configurations for how to generate custom configurations for the workflow.
