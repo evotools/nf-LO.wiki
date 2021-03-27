@@ -1,6 +1,8 @@
 # nf-LO
 *nf-LO* is a nextflow pipeline to generate lift over chain/net files for any pair of genomes. 
 
+To install all the dependencies, see the specific [wiki page](https://github.com/evotools/nf-LO/wiki/Install-dependencies).
+
 The workflow consists of four major steps:
 1. Chunking of the genomes: not always needed, but speed up the work!
 2. Alignment: this step can be performed using different aligners; fine tuning it can greatly improve the results
