@@ -11,7 +11,7 @@ We also provide a series of pre-defined configurations. These are extensively de
 Once defined the type of aligner you want to use and the distance among your genomes, you can simply run *nf-LO* as follow:
 
 ```
-nextflow run evotools/nf-LO --source mygenome1.fa --target mygenome2.fa --distance near --aligner lastz --outdir ./liftover_genome1_genome2 --no_netsynt -profile docker 
+nextflow run evotools/nf-LO --source mygenome1.fa --target mygenome2.fa --distance near --aligner lastz --outdir ./liftover_genome1_genome2 --no_netsynt -profile conda 
 ```
 
 The workflow will pre-process the inputs and return the results in the folder specified. The content is better described in the [output](https://github.com/evotools/nf-LO/wiki/Outputs) section.
