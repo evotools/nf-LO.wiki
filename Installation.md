@@ -53,8 +53,8 @@ nextflow run evotools/nf-LO -profile test
 The dependencies can be run using docker. Follow the instruction [here](https://docs.docker.com/engine/install/) to install docker on your system. 
 The docker image needs to be build locally using the Dockerfile in the folder as follow:
 ```
-wget https://raw.githubusercontent.com/evotools/nf-LO/main/Dockerfile
-wget https://raw.githubusercontent.com/evotools/nf-LO/main/environment.yml
+curl -O https://raw.githubusercontent.com/evotools/nf-LO/main/Dockerfile
+curl -O https://raw.githubusercontent.com/evotools/nf-LO/main/environment.yml
 docker build -t nflo:latest .
 ```
 
@@ -67,8 +67,8 @@ nextflow run evotools/nf-LO -profile test -with-docker nflo:latest
 You can run the workflow using a singularity container. Follow the instruction here to install [singularity](https://sylabs.io/guides/3.7/admin-guide/installation.html)
 Then, you need to build it first using the command:
 ```
-wget https://raw.githubusercontent.com/evotools/nf-LO/main/singularity.def
-wget https://raw.githubusercontent.com/evotools/nf-LO/main/environment.yml
+curl -O https://raw.githubusercontent.com/evotools/nf-LO/main/singularity.def
+curl -O https://raw.githubusercontent.com/evotools/nf-LO/main/environment.yml
 singularity build nflo.sif singularity.def
 ```
 
