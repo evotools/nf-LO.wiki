@@ -10,7 +10,7 @@ The lift over can be performed in two different ways:
 1. Using the UCSC liftOver algorithm (`--liftover_algorithm 'liftover'`)
 2. Using the crossmap software (`--liftover_algorithm 'crossmap'`)
 
-Keep in mind that, if the file type is different from bed and gff, crossmap will be forced since liftOver cannot use these files:
+Keep in mind that, if the file type is different from bed and gff, crossmap will be used by default since liftOver cannot accept these files:
 | File type |   Software used   | 
 |-----------|-------------------|
 |  gtf/gff  | liftOver/crossmap |
