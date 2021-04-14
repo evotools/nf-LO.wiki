@@ -8,7 +8,7 @@ curl -s https://get.nextflow.io | bash
 
 # Install the dependencies
 *nf-LO* uses a series of software to automatize and uniform the liftOver generation process.
-We four different ways to install and run all these dependencies:
+We provide four different ways to install and run all these dependencies:
 1. [Anaconda](https://www.anaconda.com/products/individual): this is the recommended and easiest way.
 2. [Docker](https://www.docker.com/): you can create a docker image locally by using the `Dockerfile` and `environment.yml` files in the folder
 3. [Singularity](https://sylabs.io/): you can create a singularity sif image locally by using the `singularity.def` and `environment.yml` files in the folder
@@ -51,20 +51,20 @@ nextflow run evotools/nf-LO -profile test
 
 ## Run with docker
 The dependencies can be run using docker. Follow the instruction [here](https://docs.docker.com/engine/install/) to install docker on your system. 
-The docker image needs to be build locally using the Dockerfile in the folder as follow:
+The docker image needs to be build locally using the Dockerfile in the folder as follows:
 ```
 curl -O https://raw.githubusercontent.com/evotools/nf-LO/main/Dockerfile
 curl -O https://raw.githubusercontent.com/evotools/nf-LO/main/environment.yml
 docker build -t nflo:latest .
 ```
 
-Then, you can run *nf-LO* as follow:
+Then, you can run *nf-LO* as follows:
 ```
 nextflow run evotools/nf-LO -profile test -with-docker nflo:latest
 ```
 
 ### Run with singularity
-You can run the workflow using a singularity container. Follow the instruction here to install [singularity](https://sylabs.io/guides/3.7/admin-guide/installation.html)
+You can run the workflow using a singularity container. Follow the instructions here to install [singularity](https://sylabs.io/guides/3.7/admin-guide/installation.html)
 Then, you need to build it first using the command:
 ```
 curl -O https://raw.githubusercontent.com/evotools/nf-LO/main/singularity.def
@@ -72,13 +72,13 @@ curl -O https://raw.githubusercontent.com/evotools/nf-LO/main/environment.yml
 singularity build nflo.sif singularity.def
 ```
 
-Then, you can run the workflow as follow:
+Then, you can run the workflow as follows:
 ```
 nextflow run evotools/nf-LO -profile test -with-singularity ${PWD}/nflo.sif
 ```
 
 ## Manual installation
-This is the case the system doesn't support docker, singularity and anaconda.
+This is the case if the system doesn't support docker, singularity or anaconda.
 It is possible to download all the dependencies through the script `install.sh`. 
 The script will download all the dependencies in a local bin folder:
 ```
