@@ -42,7 +42,7 @@ The following dependencies are needed to run every component of *nf-LO*:
     17. netSyntenic
     18. twoBitInfo
 
-All software used by *nf-LO* is free for academic, nonprofit and personal use. For commercial use, check the licencing coditions for the different tools separately.
+All dependecies used by *nf-LO* are free for academic, nonprofit and personal use. For commercial use, check the licencing coditions for the different tools separately.
 
 ## Anaconda
 All dependencies can be installed through anaconda. Follow the instruction [here](https://www.anaconda.com/products/individual) to install anaconda on your machine.
