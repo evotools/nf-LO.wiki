@@ -48,7 +48,7 @@ All dependecies used by *nf-LO* are free for academic, nonprofit and personal us
 All dependencies can be installed through anaconda. Follow the instruction [here](https://www.anaconda.com/products/individual) to install anaconda on your machine.
 This is the easiest route, since it can be run directly from the github repository:
 ```
-nextflow run evotools/nf-LO -profile test
+nextflow run evotools/nf-LO -profile test,conda
 ```
 
 ## Run with docker
