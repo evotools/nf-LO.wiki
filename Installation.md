@@ -42,10 +42,16 @@ The following dependencies are needed to run every component of *nf-LO*:
     17. netSyntenic
     18. twoBitInfo
 
+Plus the optional dependencies:
+1. [mafTools](https://github.com/dentearl/mafTools) (optional)
+2. [R](https://cran.r-project.org/) for reporting, with the packages:
+   1. tidyverse
+   2. Rmarkdown
+
 All dependecies used by *nf-LO* are free for academic, nonprofit and personal use. For commercial use, check the licencing coditions for the different tools separately.
 
 ## Anaconda
-All dependencies can be installed through anaconda. Follow the instruction [here](https://www.anaconda.com/products/individual) to install anaconda on your machine.
+Almost all dependencies can be installed through anaconda. Follow the instruction [here](https://www.anaconda.com/products/individual) to install anaconda on your machine.
 This is the easiest route, since it can be run directly from the github repository:
 ```
 nextflow run evotools/nf-LO -profile test,conda
