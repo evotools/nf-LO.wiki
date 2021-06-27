@@ -18,6 +18,7 @@ If you want more control over the workflow, and want to try and improve your new
 2. [Alignments](https://github.com/evotools/nf-LO/wiki/Alignments)
 3. [Chain/Net](https://github.com/evotools/nf-LO/wiki/Chain-Netting)
 4. [Liftover](https://github.com/evotools/nf-LO/wiki/Lift-over-positions)
-5. [Results](https://github.com/evotools/nf-LO/wiki/Metrics-and-reporting)
+5. [Outputs](https://github.com/evotools/nf-LO/wiki/Outputs)
+6. [Results](https://github.com/evotools/nf-LO/wiki/Metrics-and-reporting)
 
 See the [custom configurations](https://github.com/evotools/nf-LO/wiki/Custom-configurations) section for how to run the workflow on your local system.
