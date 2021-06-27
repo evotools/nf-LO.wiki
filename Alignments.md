@@ -53,7 +53,7 @@ To assist in the decision making, you can use the table below, which shows some 
 [TreeLife](http://www.timetree.org/).
 
 |       Species 1       |       Species 2       | TimeTree (MYa) |     MASH     |
-|-----------------------------------------------|
+|-----------------------|-----------------------|----------------|--------------|
 | H. sapiens (build 38) | H. sapiens (build 37) | 0 | 0.000144749 |
 | H. sapiens (build 38) | P. troglodytes | 6.7 | 0.013239 |
 | H. sapiens (build 38) | M. musculus | 90 | 0.210189 |
