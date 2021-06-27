@@ -8,3 +8,4 @@ Here is a detailed list of the output folders:
 4. chainnet: contains the refined chain/net files, that can be used for liftover 
 5. maf: this folder contains the maf (multiple alingment format) generated from the chain file; optional
 6. lifted: this folder contains the lifted and unlifted positions (present only when a file to lift is provided, see [here](https://github.com/evotools/nf-LO/wiki/Lift-over-positions) for details on the accepted inputs).
+7. reports: this folder contains the HTML reports for the workflow (cpu times, task-specific times etc) as well as the metrics for the chain (if `--maf` flag is specified and [mafTools](https://github.com/ComparativeGenomicsToolkit/mafTools) is installed) and lifted annotation (if an annotation is provided).
