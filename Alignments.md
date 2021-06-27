@@ -49,16 +49,16 @@ Blat presets for aligning same/near genomes are [here](https://github.com/ENCODE
 
 ## Examples of distances among genomes
 It can be tricky at times to define how closely or distantly related two genomes are. 
-To assist in the decision making, you can use the table below, which shows some pairs of genomes with their distances as defined by
-[TreeLife](http://www.timetree.org/).
+Even though we **strongly** advise to test different parameters and configuration, we hope to help in the decision making by showing some pairs of genomes with their [TreeLife](http://www.timetree.org/) divergence times and their MASH (v2.2) distances.
 
-|       Species 1       |       Species 2       | TimeTree (MYa) |     MASH     |
-|-----------------------|-----------------------|----------------|--------------|
-| H. sapiens (build 38) | H. sapiens (build 37) | 0 | 0.000144749 |
-| H. sapiens (build 38) | P. troglodytes | 6.7 | 0.013239 |
-| H. sapiens (build 38) | M. musculus | 90 | 0.210189 |
-| H. sapiens (build 38) | G. gallus | 312 | 1.000000 |
+|       Species 1       |       Species 2       |  TimeTree (MYa) |     MASH     |    Distance    |
+|-----------------------|-----------------------|-----------------|--------------|----------------|
+| H. sapiens (build 38) | H. sapiens (build 37) |        0        |  0.000144749 |      same      |
+| H. sapiens (build 38) |     P. troglodytes    |       6.7       |   0.013239   |  near/primate  |
+| H. sapiens (build 38) |      M. musculus      |       90        |   0.210189   | medium/general |
+| H. sapiens (build 38) |       G. gallus       |       312       |   1.000000   |       far      |
 
+Again, remember that these are just suggested presets. Each analyses should he considered differently, even by testing user-defined set of parameters.
 
 ## Custom parameters
 You can apply your own custom parameters to an alignment simply with the `--custom` flag:
