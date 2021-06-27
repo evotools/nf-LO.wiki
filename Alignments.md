@@ -47,6 +47,19 @@ Presets for near, medium and far lastz aligner can be found [here](https://githu
 Blat presets for aligning same/near genomes are [here](https://github.com/ENCODE-DCC/kentUtils/blob/master/src/hg/utils/automation/doSameSpeciesLiftOver.pl). 
 **NOTE:** we strongly advise to test custom parameters to finely tune the analyses. These presets are meant to be used to generate results quickly, and might not be best suited for your purpose.
 
+## Examples of distances among genomes
+It can be tricky at times to define how closely or distantly related two genomes are. 
+To assist in the decision making, you can use the table below, which shows some pairs of genomes with their distances as defined by
+[TreeLife](http://www.timetree.org/).
+
+|       Species 1       |       Species 2       | TimeTree (MYa) |     MASH     |
+|-----------------------------------------------|
+| H. sapiens (build 38) | H. sapiens (build 37) | 0 | 0.000144749 |
+| H. sapiens (build 38) | P. troglodytes | 6.7 | 0.013239 |
+| H. sapiens (build 38) | M. musculus | 90 | 0.210189 |
+| H. sapiens (build 38) | H. sapiens (build 37) | 312 | 1.000000 |
+
+
 ## Custom parameters
 You can apply your own custom parameters to an alignment simply with the `--custom` flag:
 ```
