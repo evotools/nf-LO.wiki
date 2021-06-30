@@ -58,6 +58,23 @@ nextflow run evotools/nf-LO -profile test,conda
 ```
 The only dependencies that at this stage cannot be installed with anaconda is [mafTools](https://github.com/dentearl/mafTools). This component is required to generate some of the final metrics of the alignments, and can be installed manually on your macOS or linux machine using the `install_maftools.sh` script. 
 
+## Mamba
+To speed up the process, you can install all the dependencies using [mamba](https://github.com/mamba-org/mamba) instead.
+First install mamba in your anaconda environment:
+```
+conda install -c conda-forge -y mamba
+```
+
+Then, create the environment using mamba:
+```
+mamba env create -f environment.yml
+```
+
+This will create a new environment in your anaconda installation folder, that you can then pass to nextflow using the `-with-conda` option:
+```
+nextflow run evotools/nf-LO -profile test -with-conda `conda info --envs | 'awk $1=="nf-LO" {print $2}'`
+```
+
 ## Run with docker
 The dependencies can be run using docker. Follow the instruction [here](https://docs.docker.com/engine/install/) to install docker on your system. 
 The docker image needs to be build locally using the Dockerfile in the folder as follows:
