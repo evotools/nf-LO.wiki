@@ -8,13 +8,13 @@ nf-LO currently supports 4 different aligners:
 3. [minimap2](https://github.com/hsinnan75/GSAlign)
 4. [GSAlign](https://github.com/lh3/minimap2)
 
-The first two are the "classic" ones used to generate lift overs, whereas the other two are ultra-fast aligners.
+The first two are the "classic" ones often used to generate lift over chain files, whereas the other two are ultra-fast aligners.
 Each has separate characteristics that makes them suitable for different use-cases. 
 However, keep in mind that the ultimate choice is yours to make, so consider testing different configurations and aligners! :)
 
 ## Same-species lift overs
-A same species lift over involves two genomes from the same species. For example, it can be used to map position from an old genome release to a newer one (e.g. HG19 to HG38) or vice-versa if needed. Alternatively, between assemblies for two different individuals.
-For these purposes, blat and GSAlign are the two recommended choices due to a higher sensitivity of alignments.
+A same species lift over involves two genomes from the same species. For example, it can be used to map position from an old genome release to a newer one (e.g. hg19 to hg38) or vice-versa if needed. Alternatively, between assemblies for two different individuals.
+For these purposes, blat and GSAlign are the recommended choices due to a higher sensitivity of alignments.
 
 ## Different species lift overs
 Different species lift over involves two genomes of individuals belonging to two different species. It can be used to map genomic regions and variants that are syntenic between two closely as well as distantly related organisms. The generation of different species lift overs can be heavily affected by the parameters used to align the genomes, so we recommend to perform different tests to define the right combination of speed and sensitivity.
@@ -43,7 +43,7 @@ The workflow comes with a series of presets that the users can apply to their da
 |           |       far         | -sen -idy 70 |
 |           |       same        | -sen |
 
-Presets for near, medium and far lastz aligner can be found [here](https://github.com/ENCODE-DCC/kentUtils/blob/master/src/hg/utils/automation/runLastzChain.sh). The parameters for lastz's primate and general are defined in the [ensembl compara pairwise genome alignments](https://m.ensembl.org/info/genome/compara/analyses.html). The general pre-set is applied to alignments, for example, of human and chicken or human and mouse. The primate is used for human to chimp, for example. 
+Presets for near, medium and far lastz alignment can be found [here](https://github.com/ENCODE-DCC/kentUtils/blob/master/src/hg/utils/automation/runLastzChain.sh). The parameters for lastz's primate and general are defined in the [ensembl compara pairwise genome alignments](https://m.ensembl.org/info/genome/compara/analyses.html). The general pre-set is applied to alignments, for example, of human and chicken or human and mouse. The primate is used for human to chimp, for example. 
 Blat presets for aligning same/near genomes are [here](https://github.com/ENCODE-DCC/kentUtils/blob/master/src/hg/utils/automation/doSameSpeciesLiftOver.pl). 
 **NOTE:** we strongly advise to test custom parameters to finely tune the analyses. These presets are meant to be used to generate results quickly, and might not be best suited for your purpose.
 
@@ -58,7 +58,7 @@ Even though we **strongly** advise to test different parameters and configuratio
 | H. sapiens (build 38) |      M. musculus      |       90        |   0.210189   | medium/general |
 | H. sapiens (build 38) |       G. gallus       |       312       |   1.000000   |       far      |
 
-Again, remember that these are just suggested presets. Each analyses should he considered differently, even by testing user-defined set of parameters.
+Again, remember that these are just suggested presets. Each analysis should be considered differently, by testing different user-defined sets of parameters.
 
 ## Custom parameters
 You can apply your own custom parameters to an alignment simply with the `--custom` flag:
