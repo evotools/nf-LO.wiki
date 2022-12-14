@@ -34,5 +34,7 @@ nf-LO will use the [dataset](https://www.ncbi.nlm.nih.gov/datasets/) software to
 Remember that you can specify only 1 identifier for the source and 1 identifier for the target. 
 If multiple source are provided for the source or the target, the pipeline will stop, not knowing which one to process.
 Therefore, remember to use:
-1. One among `--source`, `--ncbi_source` or `--igenome_source`
-2. One among `--target`, `--ncbi_target` or `--igenome_target`
+1. `--source` followed by the path/URL/NCBI accession/iGenomes name
+2. `--target` followed by the path/URL/NCBI accession/iGenomes name
+3. One of `--ncbi_source` or `--igenome_source`, if required
+2. One of `--ncbi_target` or `--igenome_target`, if required
